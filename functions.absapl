@@ -1,0 +1,4 @@
+def fun (x y) = (x / y / 3.14)
+def foo (x) = (x + 1.0)
+def some_var = (foo (fun (22.0 7.0)))
+some_var - 10.0

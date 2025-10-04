@@ -1,0 +1,4 @@
+def base (x) = (x < 2)
+def reCall (x) = (fact (x - 1) * x)
+def fact (x) = (Cond(base (x) 1 reCall (x)))
+fact (5)

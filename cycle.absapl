@@ -1,0 +1,4 @@
+def head (state) = (state < 1000.0)
+def body (state) = (state * 2.5)
+def state = (2.0)
+Cycle (head body state)
